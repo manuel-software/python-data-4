@@ -1,0 +1,5 @@
+# name | exercise | command (run as `python <command>` in the exercise folder) | what it shows
+statistics   | ex00 | tester.py   | mean, median, quartiles, standard deviation and variance from *args and **kwargs
+closure      | ex01 | tester.py   | closures that keep their own state between calls
+call-limit   | ex02 | tester.py   | a decorator that refuses calls after a limit
+dataclass    | ex03 | tester.py   | a dataclass with a generated login and a random id that cannot be passed in
