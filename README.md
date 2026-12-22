@@ -1,8 +1,8 @@
-# python-4-dod
+# python-data-4
 
 Data-oriented Python: *args and **kwargs, closures, decorators with arguments, and dataclasses.
 
-Part 4 of five small Python modules. Docs for all five, with every recorded output and plot, and a browser runner for the pure-Python exercises: https://mlrcbsousa.github.io/python-0-starting/
+Part 4 of five small Python modules. Docs for all five, with every recorded output and plot, and a browser runner for the pure-Python exercises: https://mlrcbsousa.github.io/python-data-0/
 
 ## Run
 
@@ -28,3 +28,7 @@ Python 3.10 (`.python-version`); CI runs the cases and flake8 on every push.
 Outputs are in `tests/out/`; plots that `plt.show()` would open are saved to `tests/out/figures/`.
 
 Personal learning project.
+
+## AI usage
+
+An AI assistant helped write the docs, the test runner and recorded cases, and the browser runner; the exercise code is my own.
